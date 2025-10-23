@@ -1,7 +1,7 @@
 import "./Game.css";
 import { useState, useRef } from "react";
 
-//funcao principal do jogo
+
 const Game = ({ 
   verifyLetter, 
   pickedWord, 
